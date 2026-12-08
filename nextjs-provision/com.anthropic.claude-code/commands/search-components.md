@@ -13,7 +13,7 @@ allowed-tools:
 
 # Search Components
 
-Search for shadcn-compatible components across the registries in the official directory (593 on 2026-11-24).
+Search for shadcn-compatible components across the registries in the official directory (653 on 2026-12-07).
 
 ## Instructions
 
